@@ -1,0 +1,8 @@
+# Markdown ingestion uses built-in text decoding; no extra Markdown parser package is required.
+# Ollama must be installed separately on the host machine and run locally.
+streamlit>=1.40.0
+chromadb>=0.5.0
+pypdf>=4.0.0
+python-docx>=1.1.0
+python-dotenv>=1.0.0
+requests>=2.32.0
